@@ -80,3 +80,10 @@ Third party components retain their respective licences and notices.
 `MFGUnlocker.dll` also embeds XeSS Frame Generation program data derived from
 Intel's XeSS SDK. That data is Intel's work, is not covered by the MIT License,
 and remains subject to Intel's licence terms. See [NOTICE.md](NOTICE.md).
+
+
+## 🧰 Script Collection
+Each script is independent. No unified guarantee.
+Read source code before running.
+## 📄 License
+MIT
